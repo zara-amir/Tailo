@@ -1237,7 +1237,8 @@ async function runTerziAgent(agent, payload, imageDataUrl) {
           if (res.ok) {
             const json = await res.json();
             const rawText = json?.candidates?.[0]?.content?.parts?.[0]?.text || "";
-            const cleaned = rawText.replace(/^```json\s*/i, "").replace(/```$/i, "").trim();
+            const cleaned = rawText.replace(/^
+```json\s*/i, "").replace(/```$/i, "").trim();
             const parsed = JSON.parse(cleaned);
             return { ...buildFallbackAgentData(agent, payload), ...parsed };
           }
@@ -1965,7 +1966,6 @@ function setupEvents() {
     showToast("Demo ledger reset");
   };
 
-  // New Order Modal
   const openAdd = () => {
     const m = document.getElementById("newOrderModal");
     m.classList.remove("hidden");
@@ -2012,7 +2012,6 @@ function setupEvents() {
     showToast(`Added order ${id} for ${clientName}`);
   };
 
-  // Detail Modal Actions
   document.getElementById("btnCloseDetailModal").onclick = closeOrderDetailModal;
   document.getElementById("btnDetailClose").onclick = closeOrderDetailModal;
 
@@ -2059,7 +2058,6 @@ function setupEvents() {
     showToast("Copied WhatsApp alert");
   };
 
-  // VoiceMeasure Agent
   document.getElementById("btnLoadReturning").onclick = () => {
     document.getElementById("voiceTextarea").value = isPk() ? t().retVoicePk : I18N.en.retVoiceGl;
   };
@@ -2133,7 +2131,6 @@ function setupEvents() {
   document.getElementById("btnJumpStyleFromVoice").onclick = () => switchTab("stylestudio");
   document.getElementById("btnSpeakVoice").onclick = () => speakRichReport("voice", state.voiceRes);
 
-  // StyleStudio Agent
   bindImageDropzone("style", "styleFileInput", src => {
     state.styleImg = src;
   });
@@ -2158,7 +2155,6 @@ function setupEvents() {
   document.getElementById("btnPrintStyle").onclick = () => window.print();
   document.getElementById("btnJumpCutFromStyle").onclick = () => switchTab("cutcheck");
 
-  // CutCheck Vision Agent
   bindImageDropzone("cut", "cutFileInput", src => {
     state.cutImg = src;
   });
@@ -2205,7 +2201,6 @@ function setupEvents() {
   document.getElementById("btnSpeakCut").onclick = () => speakRichReport("cut", state.cutRes);
   document.getElementById("btnJumpQcFromCut").onclick = () => switchTab("qualitypass");
 
-  // QualityPass QC Agent
   bindImageDropzone("qc", "qcFileInput", src => {
     state.qcImg = src;
   });
@@ -2256,14 +2251,12 @@ function setupEvents() {
     showToast(`Marked ${active.id} as Delivered`);
   };
 
-  // Lightbox Close
   document.getElementById("btnCloseLightbox").onclick = () => {
     const lb = document.getElementById("lightboxModal");
     lb.classList.add("hidden");
     lb.classList.remove("flex");
   };
 
-  // AI Key Modal
   const openAiModal = () => {
     document.getElementById("aiKeyInput").value = getRuntimeApiKey();
     const m = document.getElementById("aiKeyModal");
