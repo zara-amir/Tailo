@@ -1,0 +1,5 @@
+.env
+pycache/
+*.pyc
+terzi.db
+.DS_Store
