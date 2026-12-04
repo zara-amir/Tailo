@@ -86,6 +86,19 @@ const I18N = {
     symLbl: "Symmetry:",
     cutAuditLbl: "CutCheck Audit:",
     markDelivered: "✓ Mark Delivered",
+    stepperSub: "Connected Multi-Agent Workflow",
+    lblStyleOcc: "Garment & Occasion",
+    lblStyleNotes: "Fabric, Border & Client Notes",
+    lblCutStyle: "Garment Style",
+    lblCutWidth: "Cloth Width",
+    lblCutLength: "Cloth Length",
+    lblCutMeas: "Measurements & Spec Handoff",
+    lblQcSelect: "Select Order for Final Audit",
+    printBtn: "🖨️ Print",
+    nextStyleBtn: "Next: StyleStudio →",
+    nextCutBtn: "Next: CutCheck →",
+    nextQcBtn: "Next: QualityPass →",
+    chalkOverlayBtn: "📐 Toggle Chalk Alignment Overlay",
     statuses: {
       Intake: "Intake",
       "Cut Verified": "Cut Verified",
@@ -194,6 +207,19 @@ const I18N = {
     symLbl: "توازن اور صفائی:",
     cutAuditLbl: "کٹ چیک تصدیق:",
     markDelivered: "✓ حوالے کر دیا گیا",
+    stepperSub: "مربوط ملٹی ایجنٹ ورک فلو",
+    lblStyleOcc: "لباس اور موقع",
+    lblStyleNotes: "کپڑا، بارڈر اور گاہک کی ہدایات",
+    lblCutStyle: "لباس کا انداز",
+    lblCutWidth: "کپڑے کا عرض",
+    lblCutLength: "کپڑے کی لمبائی",
+    lblCutMeas: "ناپ اور ڈیزائن کی تفصیلات",
+    lblQcSelect: "حتمی معائنے کے لیے آرڈر منتخب کریں",
+    printBtn: "🖨️ پرنٹ کریں",
+    nextStyleBtn: "اگلا: اسٹائل اسٹوڈیو ←",
+    nextCutBtn: "اگلا: کٹ چیک ←",
+    nextQcBtn: "اگلا: کوالٹی پاس ←",
+    chalkOverlayBtn: "📐 چاک کٹنگ گائیڈ دکھائیں",
     statuses: {
       Intake: "ابتدائی اندراج",
       "Cut Verified": "کٹنگ تصدیق شدہ",
@@ -302,6 +328,19 @@ const I18N = {
     symLbl: "صفائی:",
     cutAuditLbl: "کٹ چیک تصدیق:",
     markDelivered: "✓ حوالے کیتا",
+    stepperSub: "جڑیا ہویا ملٹی ایجنٹ نظام",
+    lblStyleOcc: "سوٹ تے موقع",
+    lblStyleNotes: "کپڑا، بارڈر تے گاہک دی گل",
+    lblCutStyle: "سوٹ دا ڈیزائن",
+    lblCutWidth: "کپڑے دا عرض",
+    lblCutLength: "کپڑے دی لمبائی",
+    lblCutMeas: "ناپ تے ڈیزائن دی تفصیل",
+    lblQcSelect: "آخری جانچ لئی آرڈر چنو",
+    printBtn: "🖨️ پرنٹ کرو",
+    nextStyleBtn: "اگلا: اسٹائل اسٹوڈیو ←",
+    nextCutBtn: "اگلا: کٹ چیک ←",
+    nextQcBtn: "اگلا: کوالٹی پاس ←",
+    chalkOverlayBtn: "📐 چاک کٹنگ لائن وکھاؤ",
     statuses: {
       Intake: "نواں اندراج",
       "Cut Verified": "کٹنگ پکی",
@@ -410,6 +449,19 @@ const I18N = {
     symLbl: "توازن:",
     cutAuditLbl: "کټ چیک تصدیق:",
     markDelivered: "✓ سپارل شوی",
+    stepperSub: "تړلی ملټي ایجنټ سیسټم",
+    lblStyleOcc: "جامې او موقع",
+    lblStyleNotes: "ټوکر، بارډر او د پیرودونکي یادښتونه",
+    lblCutStyle: "د جامو ډول",
+    lblCutWidth: "د ټوکر عرض",
+    lblCutLength: "د ټوکر اوږدوالی",
+    lblCutMeas: "اندازه او د ډیزائن معلومات",
+    lblQcSelect: "د وروستۍ معاینې لپاره آرډر وټاکئ",
+    printBtn: "🖨️ چاپ",
+    nextStyleBtn: "بل: سټایل سټوډیو ←",
+    nextCutBtn: "بل: کټ چیک ←",
+    nextQcBtn: "بل: کوالټي پاس ←",
+    chalkOverlayBtn: "📐 د پرې کولو کرښه وښایاست",
     statuses: {
       Intake: "نوی ثبت",
       "Cut Verified": "کټنګ تایید شوی",
@@ -518,6 +570,19 @@ const I18N = {
     symLbl: "صفائي:",
     cutAuditLbl: "ڪٽ چيڪ تصديق:",
     markDelivered: "✓ حوالي ڪيو ويو",
+    stepperSub: "ڳنڍيل ملٽي ايجنٽ نظام",
+    lblStyleOcc: "پوشاڪ ۽ موقعو",
+    lblStyleNotes: "ڪپڙو، بارڊر ۽ گراهڪ جون هدايتون",
+    lblCutStyle: "پوشاڪ جو انداز",
+    lblCutWidth: "ڪپڙي جو عرض",
+    lblCutLength: "ڪپڙي جي ڊيگهه",
+    lblCutMeas: "ماپ ۽ ڊيزائن جا تفصيل",
+    lblQcSelect: "آخري جاچ لاءِ آرڊر چونڊيو",
+    printBtn: "🖨️ پرنٽ ڪريو",
+    nextStyleBtn: "اڳتي: اسٽائل اسٽوڊيو ←",
+    nextCutBtn: "اڳتي: ڪٽ چيڪ ←",
+    nextQcBtn: "اڳتي: ڪوالٽي پاس ←",
+    chalkOverlayBtn: "📐 ڪٽنگ گائيڊ لائين ڏيکاريو",
     statuses: {
       Intake: "نئين داخلا",
       "Cut Verified": "ڪٽنگ تصديق ٿيل",
@@ -833,7 +898,7 @@ function updateAiEngineBadge() {
 }
 
 function localizeOrder(order) {
-  const tr = SEED_TRANSLATIONS[effectiveLang]?.[order.id];
+  const tr = SEED_TRANSLATIONS[effectiveLang()]?.[order.id];
   return tr ? { ...order, ...tr } : order;
 }
 
@@ -886,9 +951,11 @@ function syncActiveOrderToAgents() {
 
   const cutStyleEl = document.getElementById("cutStyleInput");
   const cutWidthEl = document.getElementById("cutWidthInput");
+  const cutLengthEl = document.getElementById("cutLengthInput");
   const cutMeasEl = document.getElementById("cutMeasInput");
   if (cutStyleEl) cutStyleEl.value = active.garment;
-  if (cutWidthEl) cutWidthEl.value = active.fabric || (isPk() ? '44" Arz' : '60" Bolt');
+  if (cutWidthEl) cutWidthEl.value = active.fabric || (isPk() ? t().defCutWPk : t().defCutWGl);
+  if (cutLengthEl) cutLengthEl.value = isPk() ? t().defCutLPk : t().defCutLGl;
   if (cutMeasEl) {
     cutMeasEl.value = active.cutHandoff
       ? `${active.measurements} | ${active.cutHandoff}`
@@ -904,12 +971,21 @@ function updateQcTargetSpecCard(order) {
   const card = document.getElementById("qcTargetSpecCard");
   if (!card || !order) return;
   const bal = Math.max(0, order.amount - order.advancePaid);
+  const lang = effectiveLang();
+  const labels = {
+    en: { client: "Client", garment: "Garment", fabric: "Fabric", meas: "Measurements", notes: "Notes / Handoff", bal: "Pending Balance" },
+    ur: { client: "گاہک", garment: "لباس", fabric: "کپڑا", meas: "ناپ", notes: "تفصیلات", bal: "واجب الادا بقایا" },
+    pa: { client: "گاہک", garment: "سوٹ", fabric: "کپڑا", meas: "ناپ", notes: "تفصیل", bal: "بقایا رقم" },
+    ps: { client: "پیرودونکی", garment: "جامې", fabric: "ټوکر", meas: "اندازه", notes: "یادښتونه", bal: "پاتې پیسې" },
+    sd: { client: "گراهڪ", garment: "پوشاڪ", fabric: "ڪپڙو", meas: "ماپ", notes: "تفصيل", bal: "باقي رقم" }
+  }[lang] || { client: "Client", garment: "Garment", fabric: "Fabric", meas: "Measurements", notes: "Notes / Handoff", bal: "Pending Balance" };
+
   card.innerHTML = `
-    <div><strong>Client:</strong> ${order.clientName} (${order.id})</div>
-    <div><strong>Garment:</strong> ${order.garment} • <strong>Fabric:</strong> ${order.fabric}</div>
-    <div><strong>Measurements:</strong> ${order.measurements}</div>
-    <div><strong>Notes / Handoff:</strong> ${order.cutHandoff || order.notes || "-"}</div>
-    <div class="pt-1 font-bold text-amber-800">Pending Balance: ${order.currency} ${bal.toLocaleString()}</div>
+    <div><strong>${labels.client}:</strong> ${order.clientName} (<span dir="ltr">${order.id}</span>)</div>
+    <div><strong>${labels.garment}:</strong> ${order.garment} • <strong>${labels.fabric}:</strong> ${order.fabric}</div>
+    <div><strong>${labels.meas}:</strong> ${order.measurements}</div>
+    <div><strong>${labels.notes}:</strong> ${order.cutHandoff || order.notes || "-"}</div>
+    <div class="pt-1 font-bold text-amber-800">${labels.bal}: <span dir="ltr">${order.currency} ${bal.toLocaleString()}</span></div>
   `;
 }
 
@@ -937,22 +1013,22 @@ function updateSpeakButtons() {
 function buildRichSpokenScript(slot, data) {
   if (!data) return "";
   if (slot === "voice") {
-    return `${data.spokenSummary || ""} Client ${data.clientName || ""} ordered ${data.garment || ""}. Measurements: ${data.measurements || ""}. Total quote is ${data.currency || ""} ${data.quoteAmount || ""}. ${data.fitMemoryAlert || ""}`.trim();
+    return `${data.spokenSummary || ""} ${data.fitMemoryAlert || ""}`.trim();
   }
   if (slot === "style") {
     const conceptsText = Array.isArray(data.concepts)
       ? data.concepts
-          .map((c, idx) => `Option ${idx + 1}, ${c.title}, estimated cost ${c.estCost}: ${c.neckline}, ${c.sleeves}, ${c.hemline}.`)
+          .map((c, idx) => `${idx + 1}. ${c.title} (${c.estCost}): ${c.neckline}, ${c.sleeves}, ${c.hemline}.`)
           .join(" ")
       : "";
     return `${data.spokenSummary || ""} ${data.fabricAssessment || ""} ${conceptsText}`.trim();
   }
   if (slot === "cut") {
     const stepsText = Array.isArray(data.cuttingPlan) ? data.cuttingPlan.join(" ") : "";
-    return `${data.spokenSummary || ""} Waste saved: ${data.wasteSavedPercent || ""}. Remnant size: ${data.scrapRemnantSize || ""}. ${data.scrapMonetizationIdea || ""} Estimated extra profit: ${data.extraScrapProfit || ""}. ${stepsText}`.trim();
+    return `${data.spokenSummary || ""} ${data.scrapMonetizationIdea || ""} ${stepsText}`.trim();
   }
   if (slot === "qc") {
-    return `${data.spokenSummary || ""} Final quality score is ${data.score || 96} out of 100, verdict ${data.verdict || "PASSED"}. Stitching check: ${data.stitchingAlignment || ""}. Symmetry check: ${data.necklineAndSymmetry || ""}. ${data.whatsappMessage || ""}`.trim();
+    return `${data.spokenSummary || ""} ${data.stitchingAlignment || ""} ${data.necklineAndSymmetry || ""} ${data.whatsappMessage || ""}`.trim();
   }
   return data.spokenSummary || "";
 }
@@ -1036,13 +1112,14 @@ async function speakRichReport(slot, data) {
 function parseIntakeTranscript(transcript) {
   const clean = String(transcript || "").trim();
   const active = getActiveOrder();
+  const lang = effectiveLang();
   const currency = isPk() ? "PKR" : "USD";
 
   const clientMatch = clean.match(/(?:client|گاہک|گراهک|پیرودونکې|پیرودونکی)\s+([A-Za-z\u0600-\u06FF]+(?:\s+[A-Za-z\u0600-\u06FF]+)?)/i);
   const clientName = clientMatch
     ? clientMatch[1].trim()
     : isPk()
-    ? "Sara Khan"
+    ? lang === "en" ? "Sara Khan" : "سارہ خان"
     : "Julian Vance";
 
   const phoneMatch = clean.match(/(\+?\d[\d\s\-]{7,15}\d)/);
@@ -1055,6 +1132,58 @@ function parseIntakeTranscript(transcript) {
   const advancePaid = advMatch ? Number(advMatch[1].replace(/,/g, "")) : isPk() ? 2000 : 200;
 
   const isReturning = /returning|پرانی|پرانا|پخوانۍ|پخوانی|پراڻي|پراڻو|same measurements/i.test(clean);
+
+  if (isPk() && lang !== "en") {
+    const locMap = {
+      ur: {
+        garment: "تھری پیس کھدر سوٹ",
+        fabric: "44 انچ عرض کھدر",
+        measurements: isReturning && active ? `${active.measurements} (نئی تبدیلی کے ساتھ)` : "لمبائی 42، چھاتی 20، کمر 18، بازو 21",
+        deadline: "پیر",
+        fitMemoryAlert: isReturning && active ? `پرانی گاہک ${active.clientName} کا ریکارڈ مل گیا اور کمر کا ناپ اپڈیٹ کر دیا گیا۔` : "نیا گاہک ریکارڈ محفوظ کر کے پائپ لائن سے جوڑ دیا گیا۔",
+        handoffToStyleStudio: "اسٹائل اسٹوڈیو میں بوٹ گلا اور دامن بارڈر کی تفصیل چیک کریں۔",
+        spokenSummary: `${clientName} کا آرڈر محفوظ کر لیا گیا ہے۔ کل رقم ${quoteAmount} روپے اور ایڈوانس ${advancePaid} روپے درج ہے۔`
+      },
+      pa: {
+        garment: "تھری پیس کھدر سوٹ",
+        fabric: "44 انچ عرض کھدر",
+        measurements: isReturning && active ? `${active.measurements} (نویں ناپ نال)` : "لمبائی 42، چھاتی 20، کمر 18، بازو 21",
+        deadline: "سوموار",
+        fitMemoryAlert: isReturning && active ? `پرانی گاہک ${active.clientName} دا ریکارڈ لبھ گیا تے ناپ اپڈیٹ ہو گیا۔` : "نواں گاہک ریکارڈ محفوظ کر دتا گیا۔",
+        handoffToStyleStudio: "اسٹائل اسٹوڈیو وچ گلا تے دامن بارڈر چیک کرو۔",
+        spokenSummary: `${clientName} دا آرڈر درج ہو گیا اے۔ کل رقم ${quoteAmount} روپے تے ایڈوانس ${advancePaid} روپے اے۔`
+      },
+      ps: {
+        garment: "درې ټوټې کھدر سوټ",
+        fabric: "44 انچه عرض کھدر",
+        measurements: isReturning && active ? `${active.measurements} (له نوي بدلون سره)` : "اوږدوالی 42، سینه 20، ملا 18، لستوڼی 21",
+        deadline: "دوشنبه",
+        fitMemoryAlert: isReturning && active ? `د پخوانۍ پیرودونکې ${active.clientName} ریکارډ وموندل شو او اندازه تازه شوه.` : "د نوي پیرودونکي اندازه خوندي شوه.",
+        handoffToStyleStudio: "په سټایل سټوډیو کې د غاړې او لمنې ډیزاین وګورئ.",
+        spokenSummary: `د ${clientName} آرډر ثبت شو. ټوله بیه ${quoteAmount} روپۍ او پیشکي ${advancePaid} روپۍ ده.`
+      },
+      sd: {
+        garment: "ٿري پيس کدر سوٽ",
+        fabric: "44 انچ عرض کدر",
+        measurements: isReturning && active ? `${active.measurements} (نئين تبديلي سان)` : "ڊيگهه 42، ڇاتي 20، چيلهه 18، ٻانهن 21",
+        deadline: "سومر",
+        fitMemoryAlert: isReturning && active ? `پراڻي گراهڪ ${active.clientName} جو رڪارڊ ملي ويو ۽ ماپ اپڊيٽ ڪئي وئي.` : "نئين گراهڪ جو رڪارڊ محفوظ ڪيو ويو.",
+        handoffToStyleStudio: "اسٽائل اسٽوڊيو ۾ ڳچي ۽ دامن بارڊر جي ڊيزائن ڏسو.",
+        spokenSummary: `${clientName} جو آرڊر درج ڪيو ويو آهي. ڪل رقم ${quoteAmount} رپيا ۽ ايڊوانس ${advancePaid} رپيا آهي.`
+      }
+    }[lang];
+    if (locMap) {
+      return {
+        clientName,
+        phone,
+        quoteAmount,
+        advancePaid,
+        currency,
+        ...locMap
+      };
+    }
+  }
+
   const measurements = isReturning && active
     ? `${active.measurements} (adjusted per intake note)`
     : isPk()
@@ -1083,6 +1212,7 @@ function parseIntakeTranscript(transcript) {
 
 function buildFallbackAgentData(agent, payload) {
   const pk = isPk();
+  const lang = effectiveLang();
   const currency = pk ? "PKR" : "USD";
 
   if (agent === "voicemeasure") {
@@ -1090,6 +1220,48 @@ function buildFallbackAgentData(agent, payload) {
   }
 
   if (agent === "stylestudio") {
+    if (pk && lang !== "en") {
+      const localizedStyle = {
+        ur: {
+          fabricAssessment: "یہ کپڑا نفیس گلے کی پائپنگ، صاف بازو کف اور متوازن دامن بارڈر کے لیے بہترین ہے۔",
+          spokenSummary: "اسٹائل اسٹوڈیو نے آپ کے آرڈر کے مطابق تین بہترین ڈیزائن اور ان کا تخمینہ تیار کر لیا ہے۔",
+          concepts: [
+            { title: "تہواری گلا ایڈیشن", estCost: "PKR 1,250", neckline: "نفیس بوٹ یا وی گلا مع کنٹراسٹ پائپنگ", sleeves: "سیدھے بازو مع باریک کڑھائی والا بارڈر", hemline: "سیدھا دامن بارڈر اور صاف چاک فنشنگ" },
+            { title: "روزمرہ نفیس انداز", estCost: "PKR 850", neckline: "سادہ بین کالر یا باریک فرنٹ سلٹ", sleeves: "آرام دہ سیدھے بازو مع ڈبل سلائی", hemline: "ہموار ترپائی والا دامن" },
+            { title: "اسٹیٹمنٹ بارڈر ڈیزائن", estCost: "PKR 1,650", neckline: "کڑھائی والی پٹی اور کنٹراسٹ پائپنگ", sleeves: "بارڈر کف والے بازو", hemline: "نمایاں بارڈر پینل اور صاف سائیڈ چاک" }
+          ]
+        },
+        pa: {
+          fabricAssessment: "ایہہ کپڑا صاف گلے دی پائپنگ، سوہنے بازو تے سیدھے دامن بارڈر لئی ودھیا اے۔",
+          spokenSummary: "اسٹائل اسٹوڈیو نے سوٹ لئی تن ودھیا ڈیزائن تے خرچہ تیار کر دتا اے۔",
+          concepts: [
+            { title: "تہواری گلا ڈیزائن", estCost: "PKR 1,250", neckline: "سوہنا بوٹ یا وی گلا نال پائپنگ", sleeves: "سیدھے بازو نال باریک بارڈر", hemline: "سیدھا دامن بارڈر تے صاف چاک" },
+            { title: "روزمرہ سادہ سوٹ", estCost: "PKR 850", neckline: "صاف بین کالر گلا", sleeves: "کھلے سیدھے بازو", hemline: "صاف ترپائی والا دامن" },
+            { title: "خاص بارڈر اسٹائل", estCost: "PKR 1,650", neckline: "کڑھائی والی پٹی والا گلا", sleeves: "کف والے بازو", hemline: "وڈا بارڈر دامن تے صاف چاک" }
+          ]
+        },
+        ps: {
+          fabricAssessment: "دا ټوکر د پاکې غاړې پایپینګ، لستوڼو او برابرې لمنې لپاره ډېر مناسب دی.",
+          spokenSummary: "سټایل سټوډیو ستاسو د جامو لپاره درې غوره ډیزاینونه او لګښت چمتو کړل.",
+          concepts: [
+            { title: "د جشن ځانګړی ډیزاین", estCost: "PKR 1,250", neckline: "پاکه وی غاړه له رنګه پایپینګ سره", sleeves: "مستقیم لستوڼي له ګلدوزي بارډر سره", hemline: "برابره لمن او پاک چاکونه" },
+            { title: "ورځنی ساده سټایل", estCost: "PKR 850", neckline: "ساده بین کالر غاړه", sleeves: "آرام لستوڼي له دوه ګوني ګنډلو سره", hemline: "پاکه تاو شوې لمن" },
+            { title: "د بارډر ځانګړی جوړښت", estCost: "PKR 1,650", neckline: "ګلدوزي شوې پټۍ غاړه", sleeves: "کف لرونکي لستوڼي", hemline: "ښکلی بارډر لمن او پاک چاکونه" }
+          ]
+        },
+        sd: {
+          fabricAssessment: "هي ڪپڙو صاف ڳچي جي پائپنگ، سهڻي ٻانهن ۽ سڌي دامن بارڊر لاءِ بهترين آهي.",
+          spokenSummary: "اسٽائل اسٽوڊيو توهان جي پوشاڪ لاءِ ٽي بهترين ڊيزائن ۽ خرچ تيار ڪيا آهن.",
+          concepts: [
+            { title: "تقريبي ڳچي ايڊيشن", estCost: "PKR 1,250", neckline: "سهڻي بوٽ يا وي ڳچي پائپنگ سان", sleeves: "سڌيون ٻانهون بارڊر پٽي سان", hemline: "سڌو دامن بارڊر ۽ صاف چاڪ" },
+            { title: "روزانو سادو انداز", estCost: "PKR 850", neckline: "صاف بين ڪالر ڳچي", sleeves: "آرامده سڌيون ٻانهون", hemline: "صاف ترپائي وارو دامن" },
+            { title: "خاص بارڊر ڊيزائن", estCost: "PKR 1,650", neckline: "ڪڙهائي واري پٽي ڳچي", sleeves: "ڪف واريون ٻانهون", hemline: "نمايان بارڊر دامن ۽ صاف چاڪ" }
+          ]
+        }
+      }[lang];
+      if (localizedStyle) return localizedStyle;
+    }
+
     return {
       fabricAssessment: pk
         ? "Balanced weave suited for crisp neckline piping, clean bazu cuffs, and aligned daman border finishing."
@@ -1146,6 +1318,68 @@ function buildFallbackAgentData(agent, payload) {
   }
 
   if (agent === "cutcheck") {
+    if (pk && lang !== "en") {
+      const localizedCut = {
+        ur: {
+          status: "کٹنگ تصدیق شدہ",
+          wasteSavedPercent: "14.5%",
+          scrapRemnantSize: "16x22 انچ بارڈر کترن",
+          scrapMonetizationIdea: "بچی ہوئی کترن سے میچنگ پوٹلی بیگ یا بازو اور گلے کا بارڈر تیار کریں۔",
+          extraScrapProfit: "PKR 1,450",
+          cuttingPlan: [
+            "کٹنگ ٹیبل پر کناری برابر رکھیں اور 44 انچ عرض کی تصدیق کریں۔",
+            "قمیض کا فرنٹ گلا اور دامن بارڈر بالکل سیدھا رکھ کر کٹنگ کریں۔",
+            "بچی ہوئی کترن کو پائپنگ اور میچنگ پوٹلی بیگ کے لیے الگ محفوظ رکھیں۔"
+          ],
+          handoffToQualityPass: "دامن بارڈر سیدھا رکھ کر کٹنگ مکمل کی گئی اور کترن محفوظ کر لی گئی۔",
+          spokenSummary: "کٹ چیک وژن نے کٹنگ کا نقشہ تصدیق کر دیا ہے جس سے ساڑھے چودہ فیصد کپڑے کی بچت اور کترن سے اضافی منافع حاصل ہوگا۔"
+        },
+        pa: {
+          status: "کٹنگ پکی ہو گئی",
+          wasteSavedPercent: "14.5%",
+          scrapRemnantSize: "16x22 انچ بارڈر کترن",
+          scrapMonetizationIdea: "بچی ہوئی کترن توں میچنگ پوٹلی بیگ یا بازو دا بارڈر بناؤ۔",
+          extraScrapProfit: "PKR 1,450",
+          cuttingPlan: [
+            "میز تے کناری سیدھی رکھ کے 44 انچ عرض پکا کرو۔",
+            "قمیض دا گلا تے دامن بارڈر سیدھا رکھ کے کٹائی کرو۔",
+            "بچی کترن نوں پائپنگ تے پوٹلی بیگ لئی وکھرا سنبھالو۔"
+          ],
+          handoffToQualityPass: "دامن بارڈر سیدھا رکھ کے کٹائی مکمل تے کترن محفوظ۔",
+          spokenSummary: "کٹ چیک نے کٹائی پکی کر دتی اے تے کترن توں اضافی منافع وی دس دتا اے۔"
+        },
+        ps: {
+          status: "کټنګ تایید شو",
+          wasteSavedPercent: "14.5%",
+          scrapRemnantSize: "16x22 انچه بارډر ټوټه",
+          scrapMonetizationIdea: "له پاتې ټوټې څخه د لاسي بکس یا د لستوڼي بارډر جوړ کړئ.",
+          extraScrapProfit: "PKR 1,450",
+          cuttingPlan: [
+            "په میز باندې د ټوکر څنډه سمه کړئ او 44 انچه عرض تایید کړئ.",
+            "د کمیس غاړه او د لمنې بارډر برابر ونیسئ او پرې کړئ.",
+            "پاتې ټوټه د پایپینګ او لاسي بکس لپاره جلا وساتئ."
+          ],
+          handoffToQualityPass: "د لمنې بارډر برابر پرې شو او پاتې ټوټه خوندي شوه.",
+          spokenSummary: "کټ چیک د پرې کولو پلان تایید کړ او د پاتې ټوکر اضافي ګټه یې محاسبه کړه."
+        },
+        sd: {
+          status: "ڪٽنگ تصديق ٿيل",
+          wasteSavedPercent: "14.5%",
+          scrapRemnantSize: "16x22 انچ بارڊر ڪترن",
+          scrapMonetizationIdea: "بچيل ڪترن مان ميچنگ پوٽلي بيگ يا ٻانهن جو بارڊر تيار ڪريو.",
+          extraScrapProfit: "PKR 1,450",
+          cuttingPlan: [
+            "ڪٽنگ ٽيبل تي ڪناري سڌي رکي 44 انچ عرض جي پڪ ڪريو.",
+            "قميص جي ڳچي ۽ دامن بارڊر سڌو رکي ڪٽائي ڪريو.",
+            "بچيل ڪترن کي پائپنگ ۽ پوٽلي بيگ لاءِ الڳ محفوظ رکو."
+          ],
+          handoffToQualityPass: "دامن بارڊر سڌو رکي ڪٽنگ مڪمل ۽ ڪترن محفوظ ڪئي وئي.",
+          spokenSummary: "ڪٽ چيڪ وژن ڪٽنگ جو نقشو تصديق ڪري ڇڏيو آهي ۽ بچيل ڪپڙي مان اضافي منافعو پڻ ٻڌايو آهي."
+        }
+      }[lang];
+      if (localizedCut) return localizedCut;
+    }
+
     return {
       status: "Cut Verified",
       wasteSavedPercent: pk ? "14.5%" : "12.0%",
@@ -1174,6 +1408,53 @@ function buildFallbackAgentData(agent, payload) {
 
   const target = getActiveOrder() || getRegOrders()[0];
   const bal = Math.max(0, (target?.amount || 0) - (target?.advancePaid || 0));
+
+  if (pk && lang !== "en") {
+    const localizedQc = {
+      ur: {
+        score: 96,
+        certificateId: "QC-" + Math.floor(10000 + Math.random() * 89999),
+        verdict: "پاس شدہ",
+        stitchingAlignment: "سلائی کا تناؤ بالکل متوازن ہے اور تمام جوڑ صاف اور مضبوط ہیں۔",
+        necklineAndSymmetry: "گلا، بازو اور دامن دونوں اطراف سے بالکل برابر اور متوازن ہیں۔",
+        cutCheckVerification: "درج شدہ ناپ اور کٹ چیک ہدایات کے عین مطابق تصدیق شدہ۔",
+        whatsappMessage: `السلام علیکم ${target?.clientName || "معزز گاہک"}، ترزی ایٹیلیئر پر آپ کا آرڈر (${target?.id || ""}) کوالٹی چیک پاس کر کے تیار ہے۔ واجب الادا بقایا رقم: ${currency} ${bal.toLocaleString()}۔`,
+        spokenSummary: `کوالٹی پاس معائنہ مکمل ہو گیا ہے۔ ${target?.clientName || "گاہک"} کے لباس نے سو میں سے چھیانوے اسکور حاصل کیا ہے اور واٹس ایپ پیغام تیار ہے۔`
+      },
+      pa: {
+        score: 96,
+        certificateId: "QC-" + Math.floor(10000 + Math.random() * 89999),
+        verdict: "پاس ہو گیا",
+        stitchingAlignment: "سلائی بالکل صاف تے پکی اے۔",
+        necklineAndSymmetry: "گلا، بازو تے دامن دوہاں پاسیاں توں برابر نیں۔",
+        cutCheckVerification: "ناپ تے کٹ چیک دے مطابق سوٹ بالکل ٹھیک اے۔",
+        whatsappMessage: `السلام علیکم ${target?.clientName || "گاہک"}، ترزی تے تہاڈا سوٹ (${target?.id || ""}) تیار اے۔ بقایا رقم: ${currency} ${bal.toLocaleString()}۔`,
+        spokenSummary: `کوالٹی پاس جانچ پوری ہو گئی اے تے سوٹ نے چھیانوے نمبر حاصل کیتے نیں۔`
+      },
+      ps: {
+        score: 96,
+        certificateId: "QC-" + Math.floor(10000 + Math.random() * 89999),
+        verdict: "تایید شوی",
+        stitchingAlignment: "ګنډل ډېر پاک، منظم او مضبوط دي.",
+        necklineAndSymmetry: "غاړه، لستوڼي او لمن له دواړو خواوو برابر دي.",
+        cutCheckVerification: "د ثبت شوې اندازې او کټ چیک مطابق تایید شو.",
+        whatsappMessage: `السلام علیکم ${target?.clientName || "پیرودونکی"}، په ترزي کې ستاسو جامې (${target?.id || ""}) چمتو دي. پاتې پیسې: ${currency} ${bal.toLocaleString()}.`,
+        spokenSummary: `د کوالټي پاس معاینه بشپړه شوه او جامو له سلو څخه شپږ نوي نمرې واخیستې.`
+      },
+      sd: {
+        score: 96,
+        certificateId: "QC-" + Math.floor(10000 + Math.random() * 89999),
+        verdict: "پاس ٿيل",
+        stitchingAlignment: "سلائي بلڪل صاف، سڌي ۽ مضبوط آهي.",
+        necklineAndSymmetry: "ڳچي، ٻانهون ۽ دامن ٻنهي پاسن کان بلڪل برابر آهن.",
+        cutCheckVerification: "ماپ ۽ ڪٽ چيڪ هدايتن موجب تصديق ٿيل.",
+        whatsappMessage: `السلام عليڪم ${target?.clientName || "گراهڪ"}، ترزي تي توهان جو جوڙو (${target?.id || ""}) تيار آهي. باقي رقم: ${currency} ${bal.toLocaleString()}.`,
+        spokenSummary: `ڪوالٽي پاس جاچ مڪمل ٿي وئي آهي ۽ پوشاڪ سئو مان ڇهانوي اسڪور حاصل ڪيو آهي.`
+      }
+    }[lang];
+    if (localizedQc) return localizedQc;
+  }
+
   return {
     score: 96,
     certificateId: "QC-" + Math.floor(10000 + Math.random() * 89999),
@@ -1237,7 +1518,7 @@ async function runTerziAgent(agent, payload, imageDataUrl) {
           if (res.ok) {
             const json = await res.json();
             const rawText = json?.candidates?.[0]?.content?.parts?.[0]?.text || "";
-            const cleaned = rawText.replace(/^```json\s*/i, "").replace(/```$/i, "").trim();
+            const cleaned = rawText.replace(/^\x60{3}json\s*/i, "").replace(/\x60{3}$/i, "").trim();
             const parsed = JSON.parse(cleaned);
             return { ...buildFallbackAgentData(agent, payload), ...parsed };
           }
@@ -1480,7 +1761,26 @@ function renderThemeAndLabels() {
 
   document.getElementById("styleHeading").textContent = tr.styleTitle;
   document.getElementById("styleSub").textContent = tr.styleSub;
-  document.getElementById("btnPrintStyle").textContent = "🖨️ Print";
+  document.getElementById("btnPrintStyle").textContent = tr.printBtn;
+  document.getElementById("btnJumpCutFromStyle").textContent = tr.nextCutBtn;
+  document.getElementById("btnJumpStyleFromVoice").textContent = tr.nextStyleBtn;
+  document.getElementById("btnJumpQcFromCut").textContent = tr.nextQcBtn;
+  document.getElementById("btnToggleChalkGuide").textContent = tr.chalkOverlayBtn;
+  document.getElementById("stepperSubtitle").textContent = tr.stepperSub;
+
+  const lblMap = [
+    ["lblStyleOccasion", tr.lblStyleOcc],
+    ["lblStyleNotes", tr.lblStyleNotes],
+    ["lblCutStyle", tr.lblCutStyle],
+    ["lblCutWidth", tr.lblCutWidth],
+    ["lblCutLength", tr.lblCutLength],
+    ["lblCutMeas", tr.lblCutMeas],
+    ["lblQcSelect", tr.lblQcSelect]
+  ];
+  lblMap.forEach(([id, txt]) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = txt;
+  });
 
   document.getElementById("cutHeading").textContent = pk ? tr.cutTitlePk : tr.cutTitleGl;
   document.getElementById("cutSub").textContent = tr.cutSub;
@@ -1724,7 +2024,7 @@ function renderStyleResult() {
       const active = getActiveOrder();
       if (!concept || !active) return;
       state.appliedStyleIndex = idx;
-      const specSummary = `[Style: ${concept.title} (${concept.estCost}) — ${concept.neckline}; ${concept.sleeves}; ${concept.hemline}]`;
+      const specSummary = `[${concept.title} (${concept.estCost}) — ${concept.neckline}; ${concept.sleeves}; ${concept.hemline}]`;
       state.orders = state.orders.map(o =>
         o.id === active.id
           ? {
@@ -1777,7 +2077,7 @@ function renderQcResult() {
   document.getElementById("qcSeamsCard").innerHTML = `<strong>${tr.seamsLbl}</strong> ${d.stitchingAlignment || ""}`;
   document.getElementById("qcSymCard").innerHTML = `<strong>${tr.symLbl}</strong> ${d.necklineAndSymmetry || ""}`;
   document.getElementById("qcAuditCard").innerHTML = `<strong>${tr.cutAuditLbl}</strong> ${d.cutCheckVerification || ""}`;
-  document.getElementById("qcWhatsappPreview").innerHTML = `<strong>WhatsApp Dispatch:</strong> ${d.whatsappMessage || ""}`;
+  document.getElementById("qcWhatsappPreview").innerHTML = `<strong>WhatsApp:</strong> ${d.whatsappMessage || ""}`;
 }
 
 function renderMediaSlots() {
@@ -1945,7 +2245,6 @@ function setupEvents() {
     showToast("Demo ledger reset");
   };
 
-  // New Order Modal
   const openAdd = () => {
     const m = document.getElementById("newOrderModal");
     m.classList.remove("hidden");
@@ -1992,7 +2291,6 @@ function setupEvents() {
     showToast(`Added order ${id} for ${clientName}`);
   };
 
-  // Detail Modal Actions
   document.getElementById("btnCloseDetailModal").onclick = closeOrderDetailModal;
   document.getElementById("btnDetailClose").onclick = closeOrderDetailModal;
 
@@ -2039,7 +2337,6 @@ function setupEvents() {
     showToast("Copied WhatsApp alert");
   };
 
-  // VoiceMeasure Agent
   document.getElementById("btnLoadReturning").onclick = () => {
     document.getElementById("voiceTextarea").value = isPk() ? t().retVoicePk : I18N.en.retVoiceGl;
   };
@@ -2113,7 +2410,6 @@ function setupEvents() {
   document.getElementById("btnJumpStyleFromVoice").onclick = () => switchTab("stylestudio");
   document.getElementById("btnSpeakVoice").onclick = () => speakRichReport("voice", state.voiceRes);
 
-  // StyleStudio Agent
   bindImageDropzone("style", "styleFileInput", src => {
     state.styleImg = src;
   });
@@ -2138,7 +2434,6 @@ function setupEvents() {
   document.getElementById("btnPrintStyle").onclick = () => window.print();
   document.getElementById("btnJumpCutFromStyle").onclick = () => switchTab("cutcheck");
 
-  // CutCheck Vision Agent
   bindImageDropzone("cut", "cutFileInput", src => {
     state.cutImg = src;
   });
@@ -2185,7 +2480,6 @@ function setupEvents() {
   document.getElementById("btnSpeakCut").onclick = () => speakRichReport("cut", state.cutRes);
   document.getElementById("btnJumpQcFromCut").onclick = () => switchTab("qualitypass");
 
-  // QualityPass QC Agent
   bindImageDropzone("qc", "qcFileInput", src => {
     state.qcImg = src;
   });
@@ -2236,14 +2530,12 @@ function setupEvents() {
     showToast(`Marked ${active.id} as Delivered`);
   };
 
-  // Lightbox Close
   document.getElementById("btnCloseLightbox").onclick = () => {
     const lb = document.getElementById("lightboxModal");
     lb.classList.add("hidden");
     lb.classList.remove("flex");
   };
 
-  // AI Key Modal
   const openAiModal = () => {
     document.getElementById("aiKeyInput").value = getRuntimeApiKey();
     const m = document.getElementById("aiKeyModal");
