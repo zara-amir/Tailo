@@ -1237,8 +1237,7 @@ async function runTerziAgent(agent, payload, imageDataUrl) {
           if (res.ok) {
             const json = await res.json();
             const rawText = json?.candidates?.[0]?.content?.parts?.[0]?.text || "";
-            const cleaned = rawText.replace(/^
-```json\s*/i, "").replace(/```$/i, "").trim();
+            const cleaned = rawText.replace(/^```json\s*/i, "").replace(/```$/i, "").trim();
             const parsed = JSON.parse(cleaned);
             return { ...buildFallbackAgentData(agent, payload), ...parsed };
           }
@@ -1408,28 +1407,8 @@ function renderThemeAndLabels() {
   if (monoBox) {
     monoBox.className = `flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${
       pk ? "bg-[#0F5132]" : "bg-[#1B365D]"
-    } text-sm font-extrabold tracking-wider text-white shadow-sm`;
-  }
-
-  const modePill = document.getElementById("modePill");
-  const modePillContent = document.getElementById("modePillContent");
-  if (modePill) {
-    modePill.className = `inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-xs font-semibold ${
-      pk
-        ? "border-emerald-200 bg-emerald-50 text-[#0F5132]"
-        : "border-indigo-200 bg-indigo-50 text-[#1B365D]"
-    }`;
-  }
-  if (modePillContent) {
-    modePillContent.innerHTML = pk
-      ? `<svg viewBox="0 0 24 16" class="h-3.5 w-5 shrink-0 overflow-hidden rounded-[2px]" aria-hidden="true">
-          <rect x="0" y="0" width="6" height="16" fill="#FFFFFF" />
-          <rect x="6" y="0" width="18" height="16" fill="#01411C" />
-          <circle cx="15.5" cy="8" r="4.2" fill="#FFFFFF" />
-          <circle cx="16.8" cy="7.2" r="3.6" fill="#01411C" />
-          <polygon points="17.8,5.6 18.3,6.8 19.6,6.8 18.5,7.6 18.9,8.9 17.8,8.1 16.7,8.9 17.1,7.6 16,6.8 17.3,6.8" fill="#FFFFFF" />
-        </svg><span>${tr.pkBadge}</span>`
-      : `<span>🏛️</span><span>${tr.glBadge}</span>`;
+    } text-xl text-white shadow-sm`;
+    monoBox.textContent = "✂️";
   }
 
   document.getElementById("brandSubtitle").textContent = tr.sub;
@@ -1966,6 +1945,7 @@ function setupEvents() {
     showToast("Demo ledger reset");
   };
 
+  // New Order Modal
   const openAdd = () => {
     const m = document.getElementById("newOrderModal");
     m.classList.remove("hidden");
@@ -2012,6 +1992,7 @@ function setupEvents() {
     showToast(`Added order ${id} for ${clientName}`);
   };
 
+  // Detail Modal Actions
   document.getElementById("btnCloseDetailModal").onclick = closeOrderDetailModal;
   document.getElementById("btnDetailClose").onclick = closeOrderDetailModal;
 
@@ -2058,6 +2039,7 @@ function setupEvents() {
     showToast("Copied WhatsApp alert");
   };
 
+  // VoiceMeasure Agent
   document.getElementById("btnLoadReturning").onclick = () => {
     document.getElementById("voiceTextarea").value = isPk() ? t().retVoicePk : I18N.en.retVoiceGl;
   };
@@ -2131,6 +2113,7 @@ function setupEvents() {
   document.getElementById("btnJumpStyleFromVoice").onclick = () => switchTab("stylestudio");
   document.getElementById("btnSpeakVoice").onclick = () => speakRichReport("voice", state.voiceRes);
 
+  // StyleStudio Agent
   bindImageDropzone("style", "styleFileInput", src => {
     state.styleImg = src;
   });
@@ -2155,6 +2138,7 @@ function setupEvents() {
   document.getElementById("btnPrintStyle").onclick = () => window.print();
   document.getElementById("btnJumpCutFromStyle").onclick = () => switchTab("cutcheck");
 
+  // CutCheck Vision Agent
   bindImageDropzone("cut", "cutFileInput", src => {
     state.cutImg = src;
   });
@@ -2201,6 +2185,7 @@ function setupEvents() {
   document.getElementById("btnSpeakCut").onclick = () => speakRichReport("cut", state.cutRes);
   document.getElementById("btnJumpQcFromCut").onclick = () => switchTab("qualitypass");
 
+  // QualityPass QC Agent
   bindImageDropzone("qc", "qcFileInput", src => {
     state.qcImg = src;
   });
@@ -2251,12 +2236,14 @@ function setupEvents() {
     showToast(`Marked ${active.id} as Delivered`);
   };
 
+  // Lightbox Close
   document.getElementById("btnCloseLightbox").onclick = () => {
     const lb = document.getElementById("lightboxModal");
     lb.classList.add("hidden");
     lb.classList.remove("flex");
   };
 
+  // AI Key Modal
   const openAiModal = () => {
     document.getElementById("aiKeyInput").value = getRuntimeApiKey();
     const m = document.getElementById("aiKeyModal");
